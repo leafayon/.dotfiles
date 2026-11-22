@@ -4,7 +4,7 @@
       show-passive-items = true;
 
       icon-size = 24;
-      spacing = 5;
+      spacing = 10;
 
       orders = {
         "nm-applet" = 0;

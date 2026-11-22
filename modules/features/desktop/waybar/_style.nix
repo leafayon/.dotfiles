@@ -28,8 +28,8 @@
     #workspaces,
     #clock,
     #tray {
-      /* Top/Right/Bottom/Left */
-      padding: 5px 11px 6px 11px;
+      /* Vertical/Horizontal */
+      padding: 0 10px;
 
       border: ${toString config.theme.borderSize}px solid ${config.theme.colors.border};
       border-top: none;

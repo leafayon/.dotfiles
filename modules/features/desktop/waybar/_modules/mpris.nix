@@ -14,7 +14,7 @@
 
       tooltip = false;
 
-      format = "{status_icon} {artist} ~ {title} <small>[{position}/{length}]</small>";
+      format = "{status_icon} {artist} ~ {title} [{position}/{length}]";
       status-icons = {
         playing = " ";
         paused = " |";
@@ -29,8 +29,8 @@
 
   style = ''
     #mpris {
-      /* Top/Right/Bottom/Left */
-      padding: 5px 5px 9px 9px;
+      /* Vertical/Horizontal */
+      padding: 0 10px;
 
       border-right: ${toString config.theme.borderSize}px solid ${config.theme.colors.border};
       border-bottom: ${toString config.theme.borderSize}px solid ${config.theme.colors.border};
@@ -43,9 +43,11 @@
     #mpris.playing {
       border-color: ${config.theme.colors.active};
     }
+
     #mpris.paused {
       border-color: ${config.theme.colors.inactive};
     }
+
     #mpris.stopped {
       border-color: ${config.theme.colors.black};
     }

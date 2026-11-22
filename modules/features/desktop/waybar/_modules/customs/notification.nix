@@ -21,8 +21,8 @@
 
   style = ''
     #custom-notification {
-      /* Top/Right/Bottom/Left */
-      padding: 5px 9px 5px 9px;
+      /* Vertical/Horizontal */
+      padding: 0 10px;
 
       border-left: ${toString config.theme.borderSize}px solid ${config.theme.colors.border};
       border-bottom: ${toString config.theme.borderSize}px solid ${config.theme.colors.border};
