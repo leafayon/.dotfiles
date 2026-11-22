@@ -3,6 +3,7 @@
     imports = [
       inputs.sops-nix.nixosModules.sops
 
+      self.nixosModules.locale
       self.nixosModules.nix
       self.nixosModules.sops
       self.nixosModules.systemdboot
