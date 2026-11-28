@@ -1,4 +1,4 @@
-{ ... }: {
+{ config, ... }: {
   module = {
     "clock" = {
       interval = 1;
@@ -25,5 +25,13 @@
     };
   };
 
-  style = '''';
+  style = ''
+    #clock {
+      padding: 10px;
+
+      border-bottom: ${toString config.theme.borderSize}px solid ${config.theme.colors.border};
+
+      color: ${config.theme.colors.text};
+    }
+  '';
 }

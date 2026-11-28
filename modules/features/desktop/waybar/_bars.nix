@@ -1,11 +1,10 @@
-{ config, ... }: {
+{ ... }: {
   main = {
     layer = "top";
     position = "top";
 
     output = ["DP-1" "eDP-1"];
 
-    height = 40;
     spacing = 10;
 
     modules-left = ["mpris"];
@@ -28,7 +27,6 @@
 
     output = ["HDMI-A-1"];
 
-    height = 40;
     spacing = 10;
 
     modules-center = [
@@ -43,7 +41,6 @@
 
     output = ["DVI-1"];
 
-    height = 30;
     spacing = 10;
 
     modules-center = [

@@ -23,21 +23,20 @@
   style = ''
     #workspaces button {
       /* Vertical/Horizontal */
-      padding: 0 5px;
+      margin: 0 2.5px;
+      padding: 10px;
+
+      border-bottom: ${toString config.theme.borderSize}px solid ${config.theme.colors.border};
 
       color: ${config.theme.colors.text};
     }
 
-    #workspaces button label {
-      font-size: calc(${toString config.theme.fontSize}px+4px);
-    }
-
     #workspaces button:first-child {
-      padding-left: 0;
+      margin-left: 0;
     }
 
     #workspaces button:last-child {
-      padding-right: 0;
+      margin-right: 0;
     }
 
     #workspaces button:hover {
@@ -46,15 +45,15 @@
 
     #workspaces button.active,
     #workspaces button.visible {
-      color: ${config.theme.colors.green};
+      border-bottom-color: ${config.theme.colors.green};
     }
 
     #workspaces button.urgent {
-      color: ${config.theme.colors.urgent};
+      border-bottom-color: ${config.theme.colors.urgent};
     }
 
     #workspaces button.special {
-      color: ${config.theme.colors.special};
+      border-bottom-color: ${config.theme.colors.special};
     }
   '';
 }

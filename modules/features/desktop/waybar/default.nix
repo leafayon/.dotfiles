@@ -2,8 +2,9 @@
   flake.wrappers.waybar = { config, wlib, ... }:
 
   let
-    bars = import ./_bars.nix { inherit config; };
+    bars = import ./_bars.nix {};
 
+    battery = import ./_modules/battery.nix { inherit config; };
     clock = import ./_modules/clock.nix { inherit config; };
     hyprland = import ./_modules/hyprland.nix { inherit config; };
     mpris = import ./_modules/mpris.nix { inherit config; };
@@ -21,6 +22,7 @@
 
     settings = map(bar: (
       bar
+        // battery.module
         // clock.module
         // hyprland.module
         // mpris.module
@@ -32,6 +34,7 @@
     "style.css".content = ''''
       + (import ./_style.nix { inherit config; }).style
 
+      + battery.style
       + clock.style
       + hyprland.style
       + mpris.style

@@ -29,27 +29,27 @@
 
   style = ''
     #mpris {
-      /* Vertical/Horizontal */
-      padding: 0 10px;
+      padding: 10px;
 
-      border-right: ${toString config.theme.borderSize}px solid ${config.theme.colors.border};
       border-bottom: ${toString config.theme.borderSize}px solid ${config.theme.colors.border};
-      border-bottom-right-radius: ${toString config.theme.borderRadius}px;
 
-      background-color: ${config.theme.colors.background};
       color: ${config.theme.colors.text};
     }
 
+    #mpris:hover {
+      color: ${config.theme.colors.hover};
+    }
+
     #mpris.playing {
-      border-color: ${config.theme.colors.active};
+      border-bottom-color: ${config.theme.colors.active};
     }
 
     #mpris.paused {
-      border-color: ${config.theme.colors.inactive};
+      border-bottom-color: ${config.theme.colors.inactive};
     }
 
     #mpris.stopped {
-      border-color: ${config.theme.colors.black};
+      border-bottom-color: ${config.theme.colors.black};
     }
   '';
 }

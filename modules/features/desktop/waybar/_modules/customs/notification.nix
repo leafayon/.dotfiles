@@ -21,14 +21,10 @@
 
   style = ''
     #custom-notification {
-      /* Vertical/Horizontal */
-      padding: 0 10px;
+      padding: 10px;
 
-      border-left: ${toString config.theme.borderSize}px solid ${config.theme.colors.border};
       border-bottom: ${toString config.theme.borderSize}px solid ${config.theme.colors.border};
-      border-bottom-left-radius: ${toString config.theme.borderRadius}px;
 
-      background-color: ${config.theme.colors.background};
       color: ${config.theme.colors.text};
     }
 
@@ -41,17 +37,17 @@
     }
 
     #custom-notification.notification {
-      border-color: ${config.theme.colors.green};
+      border-bottom-color: ${config.theme.colors.green};
     }
 
     #custom-notification.dnd-none {
       font-weight: normal;
 
-      border-color: ${config.theme.colors.orange};
+      border-bottom-color: ${config.theme.colors.orange};
     }
 
     #custom-notification.dnd-notification {
-      border-color: ${config.theme.colors.red};
+      border-bottom-color: ${config.theme.colors.red};
     }
   '';
 }

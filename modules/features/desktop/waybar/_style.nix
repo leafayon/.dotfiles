@@ -24,20 +24,5 @@
     window#waybar {
       background-color: transparent;
     }
-
-    #workspaces,
-    #clock,
-    #tray {
-      /* Vertical/Horizontal */
-      padding: 0 10px;
-
-      border: ${toString config.theme.borderSize}px solid ${config.theme.colors.border};
-      border-top: none;
-      border-bottom-left-radius: ${toString config.theme.borderRadius}px;
-      border-bottom-right-radius: ${toString config.theme.borderRadius}px;
-
-      background-color: ${config.theme.colors.background};
-      color: ${config.theme.colors.text};
-    }
   '';
 }
