@@ -21,6 +21,8 @@
       padding: 10px;
 
       border-bottom: ${toString config.theme.borderSize}px solid transparent;
+
+      color: ${config.theme.colors.text};
     }
 
     #battery.state-100 {
