@@ -50,12 +50,11 @@
     };
 
     environment.systemPackages = [
-      pkgs.hyprshot
+      pkgs.devenv
       pkgs.wofi
       pkgs.discord-canary
       pkgs.brightnessctl
       pkgs.zed-editor
-      pkgs.thunar
       pkgs.nixd
       pkgs.zed-discord-presence
       pkgs.xarchiver

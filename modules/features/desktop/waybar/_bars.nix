@@ -7,7 +7,7 @@
 
     spacing = 10;
 
-    modules-left = ["mpris"];
+    #modules-left = ["mpris"];
 
     modules-center = [
       "hyprland/workspaces"

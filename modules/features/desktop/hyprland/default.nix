@@ -15,7 +15,7 @@
       + import ./_monitors.nix
       + import ./_rules.nix;
 
-    install.modules.nixos = { config, lib, ... }:
+    install.modules.nixos = { config, lib, pkgs, ... }:
 
     let
       cfg = args.config.install.getWrapperConfig config;
@@ -27,6 +27,8 @@
 
         package = cfg.wrapper;
       };
+
+      environment.systemPackages = [pkgs.hyprshot];
     };
   };
 }
