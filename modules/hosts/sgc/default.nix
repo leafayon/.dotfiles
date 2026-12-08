@@ -1,8 +1,6 @@
 { self, inputs, ... }: {
   flake.nixosConfigurations.sgc = inputs.nixpkgs.lib.nixosSystem {
     modules = [
-      inputs.openlogi.nixosModules.default
-
       self.nixosModules.commonCollection
       self.nixosModules.desktopCollection
 

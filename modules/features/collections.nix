@@ -37,7 +37,6 @@
   flake.nixosModules.desktopCollection = { pkgs, ... }: {
     imports = [
       self.nixosModules.audio
-      self.nixosModules.logitech
       self.nixosModules.regreet
       self.nixosModules.userLeaf
     ];
@@ -50,18 +49,19 @@
     };
 
     environment.systemPackages = [
-      pkgs.devenv
-      pkgs.wofi
-      pkgs.discord-canary
       pkgs.brightnessctl
-      pkgs.zed-editor
-      pkgs.nixd
-      pkgs.zed-discord-presence
-      pkgs.xarchiver
+      pkgs.devenv
+      pkgs.discord
       pkgs.gparted
-      pkgs.networkmanagerapplet
       pkgs.libnotify
+      pkgs.networkmanagerapplet
+      pkgs.nixd
+      pkgs.openlogi
       pkgs.playerctl
+      pkgs.wofi
+      pkgs.xarchiver
+      pkgs.zed-discord-presence
+      pkgs.zed-editor
     ];
   };
 }
