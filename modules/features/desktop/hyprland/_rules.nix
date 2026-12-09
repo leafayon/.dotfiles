@@ -1,6 +1,6 @@
 ''
 hl.window_rule({ match = { class = "^(jetbrains-.*|dev.zed.Zed)$" }, workspace = 1 })
-hl.window_rule({ match = { class = "^(discord-canary|teamspeak)$" }, workspace = 4 })
+hl.window_rule({ match = { class = "^(discord|discord-canary|teamspeak)$" }, workspace = 4 })
 hl.window_rule({ match = { class = "^(steam|steam_app_.*|pro.tuxcore.Lightforge)$" }, workspace = 7 })
 
 hl.workspace_rule({ workspace = 1, monitor = "DP-1" })
