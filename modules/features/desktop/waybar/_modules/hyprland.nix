@@ -1,6 +1,8 @@
 { config, ... }: {
   module = {
     "hyprland/workspaces" = {
+      tooltip = false;
+
       show-special = true;
       special-visible-only = true;
 
