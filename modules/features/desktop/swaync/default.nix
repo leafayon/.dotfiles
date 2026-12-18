@@ -36,7 +36,6 @@
 
     stylesheet = ''''
       + import ./_styles/default.nix { inherit config; }
-      + import ./_styles/controlcenter.nix { inherit config; }
 
       + import ./_styles/title-widget.nix { inherit config; };
   };

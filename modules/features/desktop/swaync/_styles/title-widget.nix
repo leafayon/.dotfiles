@@ -8,7 +8,7 @@
 }
 
 .widget-title label {
-  border-bottom: ${toString config.theme.borderSize}px solid ${config.theme.colors.border};
+  border-bottom: ${toString config.theme.borderSize}px solid ${config.theme.colors.border}/
 }
 
 .widget-title button:hover {
