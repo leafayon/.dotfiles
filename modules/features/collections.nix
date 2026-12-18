@@ -37,6 +37,7 @@
   flake.nixosModules.desktopCollection = { pkgs, ... }: {
     imports = [
       self.nixosModules.audio
+      self.nixosModules.firefox
       self.nixosModules.regreet
       self.nixosModules.userLeaf
     ];
@@ -52,6 +53,7 @@
       pkgs.brightnessctl
       pkgs.devenv
       pkgs.discord
+      pkgs.discord-canary
       pkgs.gparted
       pkgs.libnotify
       pkgs.networkmanagerapplet
