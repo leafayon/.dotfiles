@@ -3,6 +3,7 @@
     modules = [
       self.nixosModules.commonCollection
       self.nixosModules.desktopCollection
+      self.nixosModules.entertainmentCollection
 
       self.nixosModules.tardisCore
       self.nixosModules.tardisConfiguration
@@ -10,8 +11,6 @@
 
       self.nixosModules.intelCPU
       self.nixosModules.intelGPU
-
-      self.nixosModules.steam
     ];
   };
 }
