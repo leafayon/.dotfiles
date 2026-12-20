@@ -3,8 +3,6 @@
     imports = [
       inputs.sops-nix.nixosModules.sops
 
-      self.nixosModules.pkgsUnstable
-
       self.nixosModules.locale
       self.nixosModules.nix
       self.nixosModules.sops
