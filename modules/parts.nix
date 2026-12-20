@@ -9,5 +9,11 @@
 
       config.allowUnfree = true;
     };
+
+    _module.args.pkgsUnstable = import inputs.nixpkgs-unstable {
+      inherit system;
+
+      config.allowUnfree = true;
+    };
   };
 }
