@@ -1,5 +1,5 @@
 { self, ... }: {
-  flake.nixosModules.desktopCollection = { pkgs, ... }: {
+  flake.nixosModules.desktopCollection = { pkgs, pkgsUnstable, ... }: {
     imports = [
       self.nixosModules.audio
       self.nixosModules.firefox
@@ -15,9 +15,10 @@
     };
 
     environment.systemPackages = [
+      pkgsUnstable.discord-canary
+
       pkgs.brightnessctl
       pkgs.devenv
-      pkgs.discord-canary
       pkgs.gparted
       pkgs.libnotify
       pkgs.networkmanagerapplet
